@@ -88,7 +88,7 @@ export default function About() {
       <div className="flex items-center justify-center gap-2 text-stone-600 dark:text-stone-400 mt-4">
         <span>or, </span>
         <span>→</span>
-        <Link href="/resume.pdf" className="font-medium">
+        <Link href="/resume" className="font-medium">
           view my resume
         </Link>
       </div>
