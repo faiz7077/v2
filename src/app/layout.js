@@ -10,7 +10,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
   title: "Faizan Shaikh",
-  description: "Full stack developer building with React, Next.js, Spring Boot and LLMs.",
+  description: "AI and full stack engineer building LLM agents, evals, voice AI and web apps.",
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
 };
 

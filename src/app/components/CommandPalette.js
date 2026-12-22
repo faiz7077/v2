@@ -7,12 +7,7 @@ import * as Dialog from "@radix-ui/react-dialog";
 import { Search, FileText, Home, FolderGit2, Github, Linkedin, ExternalLink, Mail, CodeXml, Lightbulb, Sun, Moon } from "lucide-react";
 import useMobileDevice from "../hooks/useMobileDevice";
 import { useTheme } from "./ThemeProvider";
-
-const projects = [
-  { title: "Cogent", href: "https://cogent-one.vercel.app/", shortcut: "1" },
-  { title: "Opal", href: "https://opal-web-nine.vercel.app/", shortcut: "2" },
-  { title: "Corinna AI", href: "https://corina-ai-ten.vercel.app/", shortcut: "3" },
-];
+import projects from "../data/projects";
 
 export default function CommandPalette() {
   const [open, setOpen] = useState(false);
@@ -138,8 +133,8 @@ export default function CommandPalette() {
         e.preventDefault();
         runCommand(() => toggleTheme());
       } else if (pathname === "/projects") {
-        // Check for Digit1 through Digit3
-        const match = e.code.match(/^Digit([1-3])$/);
+        // Check for Digit1 through Digit9
+        const match = e.code.match(/^Digit([1-9])$/);
         if (match) {
           e.preventDefault();
           const num = parseInt(match[1]);
@@ -233,7 +228,7 @@ export default function CommandPalette() {
 
               {pathname === "/projects" && (
                 <Command.Group heading="Featured Projects" className="px-2 text-stone-500 dark:text-stone-400">
-                  {projects.map((project) => (
+                  {projects.map((project, index) => (
                     <Command.Item
                       key={project.href}
                       value={project.title.toLowerCase()}
@@ -242,7 +237,7 @@ export default function CommandPalette() {
                     >
                       <ExternalLink className="h-4 w-4" />
                       <span className="flex-1">{project.title}</span>
-                      <Shortcut>{project.shortcut}</Shortcut>
+                      <Shortcut>{index + 1}</Shortcut>
                     </Command.Item>
                   ))}
                 </Command.Group>

@@ -26,7 +26,7 @@ export default function About() {
           <Bullet />
           <span className="text-stone-600 dark:text-stone-400">
             full stack developer @ <span className="font-medium text-stone-800 dark:text-stone-200">SkillSync</span>{" "}
-            (remote, singapore · aug 2025 – present)
+            (remote, singapore · aug 2025 – oct 2026)
           </span>
         </li>
         <li className="group flex items-start gap-4 pl-4 relative hover:translate-x-1 transition-transform duration-200">
@@ -41,38 +41,45 @@ export default function About() {
           <span className="text-stone-600 dark:text-stone-400 italic font-medium">recently:</span>
           <ul className="grid gap-1 pl-4">
             <SubItem>
-              led a backend migration from Node.js to{" "}
-              <span className="font-medium text-stone-800 dark:text-stone-200">Java (Spring Boot)</span> for better
-              scalability and performance
+              built{" "}
+              <Link href="https://github.com/faiz7077/taskforge" className="font-medium">
+                TaskForge
+              </Link>
+              , a pipeline that writes, tests and calibrates RL coding tasks
             </SubItem>
             <SubItem>
               built{" "}
-              <Link href="https://cogent-one.vercel.app/" className="font-medium">
+              <Link href="https://github.com/faiz7077/codebase-rl-envs" className="font-medium">
+                codebase-rl-envs
+              </Link>
+              , ten RL environments made from bugs in my own code
+            </SubItem>
+            <SubItem>
+              built{" "}
+              <Link href="https://github.com/faiz7077/kalpa-voice-agent" className="font-medium">
+                kalpa-voice-agent
+              </Link>
+              , a voice agent in English &amp; Hindi you can interrupt
+            </SubItem>
+            <SubItem>
+              built{" "}
+              <Link href="https://github.com/faiz7077/cogent" className="font-medium">
                 Cogent
               </Link>
-              , an autonomous terminal coding agent that works with Anthropic, Gemini &amp; Groq
+              , a terminal coding agent that works with Anthropic, Gemini &amp; Groq
             </SubItem>
             <SubItem>
-              shipped{" "}
-              <Link href="https://opal-web-nine.vercel.app/" className="font-medium">
-                Opal
-              </Link>
-              , a screen recording SaaS (web + Electron desktop) with AI transcription &amp; summaries
-            </SubItem>
-            <SubItem>
-              made{" "}
-              <Link href="https://corina-ai-ten.vercel.app/" className="font-medium">
-                Corinna AI
-              </Link>
-              , an AI sales chatbot that books appointments and manages leads
+              at SkillSync, led the AI voice interviewer and the{" "}
+              <span className="font-medium text-stone-800 dark:text-stone-200">Java (Spring Boot)</span> backend, from
+              its first commit to 170+ endpoints
             </SubItem>
           </ul>
         </li>
         <li className="group flex items-start gap-4 pl-4 relative hover:translate-x-1 transition-transform duration-200">
           <Bullet />
           <span className="text-stone-600 dark:text-stone-400">
-            i work across the stack with React, Next.js, Node.js, Spring Boot, PostgreSQL &amp; MySQL, and like
-            building with LLMs
+            i build LLM agents, evals and voice AI in Python, TypeScript &amp; Java, and work across the stack with
+            FastAPI, React, Next.js, Spring Boot &amp; PostgreSQL
           </span>
         </li>
       </ul>

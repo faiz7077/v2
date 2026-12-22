@@ -3,50 +3,12 @@
 import Link from "../components/Link";
 import ProjectList from "../components/ProjectList";
 
-import CogentImage from "../assets/projects/cogent.png";
-import OpalImage from "../assets/projects/opal.png";
-import CorinaImage from "../assets/projects/corina.png";
+import projects from "../data/projects";
 
 import { useState } from "react";
 import { Search } from "lucide-react";
 
 export default function Home() {
-  const projects = [
-    {
-      title: "Cogent",
-      href: "https://cogent-one.vercel.app/",
-      description:
-        "an autonomous terminal coding agent with an iterative agent loop, streaming LLM responses, and filesystem, shell, search & Git tools. Provider-agnostic (Anthropic, Gemini, Groq) with permission controls, persistent sessions and context compaction.",
-      image: CogentImage,
-      imageAlt: "Cogent",
-      technologies: ["TypeScript", "Node.js", "Anthropic", "Gemini", "Groq", "LLM Agents"],
-      github: "https://github.com/faiz7077/cogent",
-      demo: "https://cogent-one.vercel.app/",
-    },
-    {
-      title: "Opal",
-      href: "https://opal-web-nine.vercel.app/",
-      description:
-        "a full-stack screen recording SaaS with a Next.js web app and Electron desktop client — record, manage and share videos with real-time cloud uploads, plus AI-powered transcription and summaries.",
-      image: OpalImage,
-      imageAlt: "Opal",
-      technologies: ["Next.js", "Electron", "Express.js", "PostgreSQL", "Socket.io", "OpenAI", "Cloudinary", "Clerk", "Stripe"],
-      github: "https://github.com/faiz7077/Opal-web",
-      demo: "https://opal-web-nine.vercel.app/",
-    },
-    {
-      title: "Corinna AI",
-      href: "https://corina-ai-ten.vercel.app/",
-      description:
-        "an AI-powered sales chatbot for real-time conversations, automated appointment booking, lead management and customizable chatbot workflows, with email marketing and plan-based features.",
-      image: CorinaImage,
-      imageAlt: "Corinna AI",
-      technologies: ["Next.js", "PostgreSQL", "OpenAI", "Stripe", "Clerk"],
-      github: "https://github.com/faiz7077/Corinna",
-      demo: "https://corina-ai-ten.vercel.app/",
-    },
-  ];
-
   const [searchTerm, setSearchTerm] = useState("");
 
   return (
