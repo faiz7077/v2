@@ -116,7 +116,7 @@ export default function CommandPalette() {
         runCommand(() => router.push("/projects"));
       } else if (key === "l") {
         e.preventDefault();
-        runCommand(() => window.open("https://www.linkedin.com/in/faizan-shaikh-9b4649229/", "_blank"));
+        runCommand(() => window.open("https://www.linkedin.com/in/faizanshaikh0323/", "_blank"));
       } else if (key === "g") {
         e.preventDefault();
         runCommand(() => window.open("https://github.com/faiz7077", "_blank"));
@@ -267,7 +267,7 @@ export default function CommandPalette() {
               <Command.Group heading="Links" className="px-2 text-stone-500 dark:text-stone-400">
                 <Command.Item
                   value="linkedin"
-                  onSelect={() => runCommand(() => window.open("https://www.linkedin.com/in/faizan-shaikh-9b4649229/", "_blank"))}
+                  onSelect={() => runCommand(() => window.open("https://www.linkedin.com/in/faizanshaikh0323/", "_blank"))}
                   className="flex items-center gap-2 px-3 py-2 text-sm text-stone-600 dark:text-stone-400 rounded hover:bg-stone-100 dark:hover:bg-stone-800 cursor-pointer data-[selected=true]:bg-stone-100 dark:data-[selected=true]:bg-stone-800"
                 >
                   <Linkedin className="h-4 w-4" />

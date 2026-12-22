@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/faizan-shaikh-9b4649229/">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/faizanshaikh0323/">LinkedIn</a> ·
   <a href="https://github.com/faiz7077">GitHub</a> ·
   <a href="mailto:faizanshaikh008007@gmail.com">Email</a> ·
   <a href="public/resume.pdf">Resume</a>

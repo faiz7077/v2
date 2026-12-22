@@ -4,7 +4,7 @@ export default function Footer({ className }) {
   const links = [
     {
       name: "linkedin",
-      href: "https://www.linkedin.com/in/faizan-shaikh-9b4649229/",
+      href: "https://www.linkedin.com/in/faizanshaikh0323/",
       icon: Linkedin,
     },
     {
